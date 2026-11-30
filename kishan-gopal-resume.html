@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kishan Gopal – Resume</title>
+<style>
+  :root {
+    --paper: #ffffff;
+    --ink: #1c2330;
+    --slate: #566073;
+    --accent: #0e6a68;
+    --tint: #eef5f4;
+    --rule: #d8dfe6;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { background: #e9edf1; }
+  body {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--ink);
+  }
+  .toolbar {
+    max-width: 210mm;
+    margin: 16px auto 0;
+    padding: 0 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    color: var(--slate);
+  }
+  .toolbar button {
+    font: inherit;
+    color: #fff;
+    background: var(--accent);
+    border: 0;
+    border-radius: 6px;
+    padding: 8px 14px;
+    cursor: pointer;
+  }
+  .toolbar button:focus-visible { outline: 3px solid #7cc4c1; outline-offset: 2px; }
+  .page {
+    width: 210mm;
+    max-width: 100%;
+    min-height: 297mm;
+    margin: 12px auto 32px;
+    background: var(--paper);
+    display: grid;
+    grid-template-columns: 68mm 1fr;
+    box-shadow: 0 2px 14px rgba(20, 30, 45, .12);
+  }
+  aside {
+    background: var(--tint);
+    padding: 26px 20px;
+    border-right: 1px solid var(--rule);
+  }
+  main { padding: 26px 28px; }
+  h1 {
+    font-family: var(--serif);
+    font-size: 34px;
+    line-height: 1.1;
+    margin: 0 0 4px;
+    letter-spacing: -.01em;
+  }
+  .role { color: var(--accent); font-weight: 600; font-size: 15px; margin: 0 0 22px; }
+  h2 {
+    font-family: var(--serif);
+    font-size: 17px;
+    margin: 22px 0 8px;
+    padding-left: 10px;
+    border-left: 3px solid var(--accent);
+    line-height: 1.2;
+  }
+  aside h2 { font-size: 15px; margin-top: 20px; }
+  aside h2:first-of-type { margin-top: 0; }
+  p { margin: 0 0 8px; }
+  ul { margin: 0; padding-left: 18px; }
+  li { margin-bottom: 4px; }
+  aside ul { list-style: none; padding: 0; }
+  aside li { margin-bottom: 5px; word-break: break-word; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .job { margin-bottom: 14px; }
+  .job-head { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  .job-title { font-weight: 600; }
+  .when { color: var(--slate); font-size: 13px; }
+  .company { color: var(--slate); margin-bottom: 4px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tags span {
+    background: #fff;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 2px 7px;
+    font-size: 12.5px;
+  }
+  [contenteditable]:hover { background: #fff8d6; }
+  [contenteditable]:focus { outline: 2px solid var(--accent); background: #fff; }
+  .hint { color: var(--slate); font-size: 12.5px; }
+
+  @media (max-width: 760px) {
+    .page { grid-template-columns: 1fr; min-height: 0; }
+    aside { border-right: 0; border-bottom: 1px solid var(--rule); }
+  }
+  @media print {
+    @page { size: A4; margin: 0; }
+    html, body { background: #fff; }
+    .toolbar { display: none; }
+    .page { box-shadow: none; margin: 0; width: 210mm; min-height: 297mm; }
+    [contenteditable]:hover { background: none; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <span>Click any text to edit it. Replace everything in [brackets], then print or save as PDF.</span>
+  <button type="button" onclick="window.print()">Save as PDF</button>
+</div>
+
+<div class="page" contenteditable="true" spellcheck="true">
+  <aside>
+    <h2>Contact</h2>
+    <ul>
+      <li>[Phone number]</li>
+      <li>[Email address]</li>
+      <li>[City, India]</li>
+      <li><a href="https://www.linkedin.com/in/kishan-gopal-235550118/">linkedin.com/in/kishan-gopal-235550118</a></li>
+    </ul>
+
+    <h2>Core skills</h2>
+    <div class="tags">
+      <span>Workflow automation</span>
+      <span>AI agents</span>
+      <span>CRM integration</span>
+      <span>API integration</span>
+      <span>Lead management</span>
+    </div>
+
+    <h2>Tools</h2>
+    <div class="tags">
+      <span>n8n</span>
+      <span>Odoo</span>
+      <span>Google Gemini</span>
+      <span>WhatsApp</span>
+      <span>Google Sheets</span>
+      <span>REST APIs</span>
+      <span>[Add more]</span>
+    </div>
+
+    <h2>Education</h2>
+    <p><strong>[Degree, field]</strong><br>[College or university]<br><span class="when">[Year]</span></p>
+
+    <h2>Languages</h2>
+    <ul>
+      <li>English – [level]</li>
+      <li>Hindi – [level]</li>
+    </ul>
+  </aside>
+
+  <main>
+    <h1>Kishan Gopal</h1>
+    <p class="role">Automation and AI agent developer</p>
+
+    <h2>Summary</h2>
+    <p>I build automation and AI agents that help businesses respond to leads faster and cut manual work. My focus is n8n workflows connected to Odoo CRM, WhatsApp, and Google Gemini. [Add one sentence about your years of experience and the kind of clients or teams you work with.]</p>
+
+    <h2>Experience</h2>
+    <div class="job">
+      <div class="job-head">
+        <span class="job-title">[Job title]</span>
+        <span class="when">[Start date] – [End date or Present]</span>
+      </div>
+      <div class="company">[Company name], [City]</div>
+      <ul>
+        <li>[What you built or owned, with a result: "Automated X, which reduced Y by Z".]</li>
+        <li>[A second achievement with a number, such as hours saved, leads handled, or response time.]</li>
+        <li>[A third achievement or responsibility.]</li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="job-head">
+        <span class="job-title">[Previous job title]</span>
+        <span class="when">[Start date] – [End date]</span>
+      </div>
+      <div class="company">[Company name], [City]</div>
+      <ul>
+        <li>[Achievement or responsibility.]</li>
+        <li>[Achievement or responsibility.]</li>
+      </ul>
+    </div>
+
+    <h2>Projects</h2>
+    <div class="job">
+      <div class="job-head">
+        <span class="job-title">WhatsApp lead automation with an AI agent</span>
+        <span class="when">n8n · Odoo · Gemini</span>
+      </div>
+      <ul>
+        <li>New leads from a Google Sheet or API trigger an automatic WhatsApp template message.</li>
+        <li>When a customer replies, a Gemini-powered agent chats about the company's services only.</li>
+        <li>At the end of the chat, the agent sends a lead score report to an API and the lead data is connected to Odoo CRM.</li>
+        <li>[Add a result, such as reply rate or time saved, if you have one.]</li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="job-head">
+        <span class="job-title">[Second project name]</span>
+        <span class="when">[Tools used]</span>
+      </div>
+      <ul>
+        <li>[One line on the problem and what you built.]</li>
+      </ul>
+    </div>
+
+    <h2>Certifications</h2>
+    <ul>
+      <li>[Certification name, issuer, year]</li>
+    </ul>
+
+    <p class="hint">Delete this line and any section you do not need before printing.</p>
+  </main>
+</div>
+
+</body>
+</html>
